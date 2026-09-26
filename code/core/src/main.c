@@ -16,8 +16,6 @@ void main (void) {
 }
 
 __attribute__((noreturn)) void ErrorHandler (void) {
-    __disable_irq();
-
     while (true) {
         asm("nop");
     }
