@@ -4,3 +4,27 @@ build/
 
 compile_commands.json
 *.code-workspace
+
+# --- Игнорирование для KiCAD ---
+# Резервные копии и автосохранения
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+_autosave-*
+
+# Локальные настройки и кэш (специфичны для каждой машины)
+*.kicad_prl
+fp-info-cache
+*.lck
+
+# Сгенерированные файлы (если не хотите их версионировать)
+*.net
+production/
+*.pdf
+*.step
+*.wrl
+
+# --- Общие временные файлы ---
+*~
+.DS_Store
+Thumbs.db
