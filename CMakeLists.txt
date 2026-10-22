@@ -13,7 +13,7 @@ add_library( cmsis STATIC
     ${LIBCMSIS_DIR}/Device/ST/STM32F4xx/Source/Templates/system_stm32f4xx.c
     ${LIBCMSIS_DIR}/Device/ST/STM32F4xx/Source/Templates/gcc/startup_stm32f411xe.s
 )
-target_include_directories( cmsis SYSTEM
+target_include_directories( cmsis
     PUBLIC 
         ${LIBCMSIS_DIR}/Include
         ${LIBCMSIS_DIR}/Device/ST/STM32F4xx/Include
@@ -24,6 +24,21 @@ target_compile_definitions( cmsis
         STM32F411xE
 )
 
+# Создаём библиотеку libll
+set( LIBLL_DIR ${CMAKE_SOURCE_DIR}/../STM32CubeF4/Drivers/STM32F4xx_HAL_Driver )
+file( GLOB_RECURSE LIBLL_SRCS "${LIBLL_DIR}/Src/*_ll_*.c" )
+add_library( ll STATIC )
+target_link_libraries( ll 
+    PUBLIC 
+        cmsis
+)
+target_sources( ll PRIVATE ${LIBLL_SRCS} )
+target_include_directories( ll 
+    PUBLIC 
+        ${LIBLL_DIR}/Inc
+        ${CMAKE_SOURCE_DIR}/code/core/inc
+)
+
 # --- Добавление исходников ---
 # Создаём исполняемый файл
 add_executable( ${PROJECT_NAME} )
@@ -31,6 +46,7 @@ add_executable( ${PROJECT_NAME} )
 target_link_libraries( ${PROJECT_NAME} 
     PRIVATE
         cmsis 
+        ll
 )
 
 # Добавляем исходные файлы
