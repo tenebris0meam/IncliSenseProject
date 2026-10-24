@@ -429,17 +429,13 @@
         "uuid": "5677b451-f0be-483e-ab24-21acaa3f3fb8"
       }
     ],
-    "used_designators": "R1-5,Y1,C1-14,J1,Q1-2,U1-7",
+    "used_designators": "R1-13,Y1,D1-4,C1-17,J1,Q1-3,U1-9",
     "variants": []
   },
   "sheets": [
     [
       "5677b451-f0be-483e-ab24-21acaa3f3fb8",
       "Иерархический лист"
-    ],
-    [
-      "0be514fe-287d-4354-97f5-db9bdb0b7ba9",
-      "Блок питания"
     ],
     [
       "86b8521c-41f2-4b07-a4a9-176176c34190",
