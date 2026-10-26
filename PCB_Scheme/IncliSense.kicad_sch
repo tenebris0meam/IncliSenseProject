@@ -2740,6 +2740,136 @@
 		)
 		(uuid "0d381519-1cb8-4de4-9348-8ce543fb3023")
 	)
+	(label "SDA2"
+		(at 203.2 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "173c3f2f-3274-47ad-97f8-3e712975fb26")
+	)
+	(label "CC2"
+		(at 59.69 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1adc11be-7560-4f2c-8de8-3d04787da2d4")
+	)
+	(label "INT3"
+		(at 215.9 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "21637578-e53d-44f1-8e38-00c44552c16c")
+	)
+	(label "INT2"
+		(at 215.9 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "26cca5aa-2030-409b-9053-1da7da793b43")
+	)
+	(label "CC1"
+		(at 59.69 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "30b197d0-55f4-489e-bcc5-458ff46898f3")
+	)
+	(label "INT1"
+		(at 215.9 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36b91147-cdf8-4052-a5a9-b39a54450b82")
+	)
+	(label "DM"
+		(at 59.69 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3aeb5f14-c4f6-4f46-9239-89e7c84ba3b5")
+	)
+	(label "SCL1"
+		(at 203.2 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4afe87eb-7dbd-460f-b82c-6190b1cada9a")
+	)
+	(label "INT0"
+		(at 215.9 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "59367465-1c59-46a6-8145-a33254174e57")
+	)
+	(label "3.3V"
+		(at 119.38 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "685e7713-bf01-4cdd-8396-644442ce49d5")
+	)
+	(label "SENSCLK"
+		(at 203.2 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "68f4ff54-0263-4159-8d58-118b51b3ed8c")
+	)
+	(label "SCL2"
+		(at 203.2 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "871059e6-bd7a-403d-948a-3006d2e7b73a")
+	)
+	(label "DP"
+		(at 59.69 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8baa42c9-e803-4a7e-8c61-5ef0f31bd8d8")
+	)
 	(label "DM"
 		(at 147.32 64.77 180)
 		(effects
@@ -2750,6 +2880,16 @@
 		)
 		(uuid "a24f3ee4-a2d5-4260-90a1-3e0dedc47c7c")
 	)
+	(label "SENSSYN"
+		(at 203.2 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7c54a3c-5b2c-44ad-9214-46b03a9a0dc8")
+	)
 	(label "DP"
 		(at 78.74 114.3 0)
 		(effects
@@ -2759,6 +2899,56 @@
 			(justify left bottom)
 		)
 		(uuid "c8a373b2-5d2a-482c-ae06-36cdeb945f30")
+	)
+	(label "SBU1"
+		(at 55.88 124.46 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2401eea-2aca-4933-8457-f9657e1e7ae8")
+	)
+	(label "GND"
+		(at 50.8 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3fa4b6e-c167-4ee7-a863-c6f428dabfb1")
+	)
+	(label "SBU2"
+		(at 55.88 127 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e79280e6-1fe9-44bf-825f-1ab8b8a03f86")
+	)
+	(label "VBUS"
+		(at 58.42 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eaf73cb7-aa2b-4044-a907-3150077d218e")
+	)
+	(label "SDA1"
+		(at 203.2 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb097a1a-62b4-407e-9fe2-7d8faa6ed1c5")
 	)
 	(label "DP"
 		(at 147.32 67.31 180)
