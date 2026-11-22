@@ -11,6 +11,7 @@ compile_commands.json
 *.kicad_pcb-bak
 *-backups/
 _autosave-*
+.history/
 
 # Локальные настройки и кэш (специфичны для каждой машины)
 *.kicad_prl

@@ -1035,12 +1035,8 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SMAJ24A"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Power_Protection:ESDA5V3L"
 			(pin_names
-				(offset 1.016)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1049,27 +1045,41 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 0 2.54 0)
+				(at 5.715 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "SMAJ24A"
-				(at 0 -2.54 0)
+			(property "Value" "ESDA5V3L"
+				(at 5.715 0.635 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SMA"
-				(at 0 -5.08 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+				(at -15.24 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/esdal.pdf"
+				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1079,8 +1089,8 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-				(at -1.27 0 0)
+			(property "Description" "TVS Diode Array, 5.5V Standoff, 2 Channels, SOT23"
+				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1090,7 +1100,7 @@
 					)
 				)
 			)
-			(property "Description" "400W unidirectional Transient Voltage Suppressor, 24.0Vr, SMA(DO-214AC)"
+			(property "ki_keywords" "usb esd protection suppression transient"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1101,7 +1111,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "unidirectional diode TVS voltage suppressor"
+			(property "ki_fp_filters" "SOT?23*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1112,48 +1122,151 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "D*SMA*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SMAJ24A_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SMAJ24A_1_1"
+			(symbol "ESDA5V3L_0_0"
 				(pin passive line
-					(at -3.81 0 0)
+					(at 0 -5.08 90)
 					(length 2.54)
-					(name "A1"
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ESDA5V3L_0_1"
+				(rectangle
+					(start -4.445 2.54)
+					(end 4.445 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.016) (xy -3.302 1.27) (xy -1.905 1.27) (xy -1.778 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -1.905 0) (xy -3.175 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.016) (xy 1.778 1.27) (xy 3.175 1.27) (xy 3.302 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ESDA5V3L_1_1"
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1169,9 +1282,9 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
+					(at 2.54 5.08 270)
 					(length 2.54)
-					(name "A2"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1819,28 +1932,16 @@
 		(uuid "1a9b6ca8-21a1-4fa5-9531-2426a348b8e3")
 	)
 	(junction
-		(at 67.31 129.54)
+		(at 82.55 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "216cf60e-c245-4492-a61d-e4c1cb89322e")
-	)
-	(junction
-		(at 92.71 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2415750f-5c46-415f-b185-b3295d278b00")
+		(uuid "1ec6b30e-e5b4-45eb-82e0-a199b4d9f006")
 	)
 	(junction
 		(at 173.99 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30394b37-3444-4a70-a7fa-16e8ebada04d")
-	)
-	(junction
-		(at 82.55 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "48c28dcc-10bb-4557-be4d-7685a8c613d9")
 	)
 	(junction
 		(at 54.61 114.3)
@@ -1853,6 +1954,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62510dbf-4537-49b9-a5ec-fc56d31c14ad")
+	)
+	(junction
+		(at 82.55 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "791adac8-e80a-491b-b846-d47b25b41bd6")
 	)
 	(junction
 		(at 71.12 134.62)
@@ -1891,16 +1998,10 @@
 		(uuid "d74c3052-b19b-4af8-a4c7-8e92063301e1")
 	)
 	(junction
-		(at 82.55 134.62)
+		(at 96.52 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ddcd3d28-6cc4-4916-a2ef-340983f978ab")
-	)
-	(junction
-		(at 92.71 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e77175b7-2fa6-4448-9c3d-6be611ff8089")
+		(uuid "da279d2b-3eaa-4b94-a37a-604dce08889c")
 	)
 	(junction
 		(at 105.41 66.04)
@@ -1909,26 +2010,16 @@
 		(uuid "f0c4656f-9200-4ac6-9a5a-bd30bcd1572d")
 	)
 	(junction
-		(at 86.36 134.62)
+		(at 87.63 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f3857f49-c722-40c9-b2d2-5757dcf899fc")
 	)
 	(junction
-		(at 96.52 134.62)
+		(at 87.63 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fe0e2305-187c-4a77-808b-03c634120a77")
-	)
-	(wire
-		(pts
-			(xy 96.52 123.19) (xy 96.52 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0432645e-a49d-43ab-9b1b-c779eceed61a")
+		(uuid "fb22d1e9-ffa2-4980-afbe-d0bf0d64b594")
 	)
 	(wire
 		(pts
@@ -1952,16 +2043,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 121.92) (xy 57.15 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "088b3557-0584-458b-8a60-111359245ed1")
-	)
-	(wire
-		(pts
 			(xy 194.31 83.82) (xy 223.52 83.82)
 		)
 		(stroke
@@ -1972,7 +2053,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 104.14) (xy 86.36 123.19)
+			(xy 82.55 104.14) (xy 82.55 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1982,17 +2063,17 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 130.81) (xy 96.52 134.62)
+			(xy 93.98 104.14) (xy 82.55 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "12439cc3-3a8b-431b-bfa6-6978cbb94852")
+		(uuid "11474576-4027-43b3-b549-88f48f6a0474")
 	)
 	(wire
 		(pts
-			(xy 55.88 127) (xy 54.61 127)
+			(xy 57.15 127) (xy 54.61 127)
 		)
 		(stroke
 			(width 0)
@@ -2052,13 +2133,23 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 130.81) (xy 86.36 134.62)
+			(xy 82.55 130.81) (xy 82.55 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1b120df4-7f15-4e5e-9d5b-54866464e829")
+	)
+	(wire
+		(pts
+			(xy 57.15 127) (xy 57.15 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e07b98a-b8cc-4902-9147-907b1985f460")
 	)
 	(wire
 		(pts
@@ -2072,17 +2163,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 121.92) (xy 67.31 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2eef6b0c-30a1-4b78-a639-aff44d751f15")
-	)
-	(wire
-		(pts
-			(xy 92.71 123.19) (xy 92.71 101.6)
+			(xy 87.63 123.19) (xy 87.63 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2112,7 +2193,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 134.62) (xy 86.36 134.62)
+			(xy 39.37 134.62) (xy 82.55 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2172,6 +2253,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 132.08) (xy 96.52 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ead9adf-9cd8-45d1-be6b-0b51509987f2")
+	)
+	(wire
+		(pts
 			(xy 274.32 62.23) (xy 274.32 110.49)
 		)
 		(stroke
@@ -2222,7 +2313,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 101.6) (xy 96.52 101.6)
+			(xy 54.61 101.6) (xy 87.63 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2312,16 +2403,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 129.54) (xy 55.88 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "861e8d5d-d6c0-400f-80a0-9676ff258b73")
-	)
-	(wire
-		(pts
 			(xy 194.31 72.39) (xy 223.52 72.39)
 		)
 		(stroke
@@ -2329,6 +2410,16 @@
 			(type default)
 		)
 		(uuid "87daf84a-be13-444d-972e-79ee46735c8e")
+	)
+	(wire
+		(pts
+			(xy 93.98 121.92) (xy 93.98 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bc56e65-57d3-4043-a054-dbfdc71a565b")
 	)
 	(wire
 		(pts
@@ -2352,17 +2443,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 134.62) (xy 105.41 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "938f90a0-a205-41ca-b630-8f029f3221c9")
-	)
-	(wire
-		(pts
-			(xy 92.71 130.81) (xy 92.71 134.62)
+			(xy 87.63 130.81) (xy 87.63 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2392,13 +2473,23 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 104.14) (xy 86.36 104.14)
+			(xy 54.61 104.14) (xy 82.55 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9bff4c62-9b17-4fbc-be6e-0fcd68c6a476")
+	)
+	(wire
+		(pts
+			(xy 96.52 134.62) (xy 105.41 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f79f915-bbc9-49fb-93ca-04600ac8ebcf")
 	)
 	(wire
 		(pts
@@ -2419,16 +2510,6 @@
 			(type default)
 		)
 		(uuid "aa67717c-ee16-48bd-8ed0-5a9c975b5581")
-	)
-	(wire
-		(pts
-			(xy 82.55 130.81) (xy 82.55 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "accf5db5-fceb-49a6-a519-5294e0891c68")
 	)
 	(wire
 		(pts
@@ -2462,7 +2543,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 124.46) (xy 54.61 124.46)
+			(xy 57.15 124.46) (xy 54.61 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2479,6 +2560,16 @@
 			(type default)
 		)
 		(uuid "b9ce52a1-2ee5-4505-86d8-dc6be8fafe00")
+	)
+	(wire
+		(pts
+			(xy 99.06 121.92) (xy 99.06 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bac8caca-fe3c-4411-b97c-56377e79feaa")
 	)
 	(wire
 		(pts
@@ -2582,13 +2673,23 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 104.14) (xy 82.55 123.19)
+			(xy 57.15 123.19) (xy 57.15 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d8257cda-ab7b-45d2-bba7-52f0550d0d52")
+		(uuid "d972613c-f870-4491-8955-d3fe683ea269")
+	)
+	(wire
+		(pts
+			(xy 99.06 101.6) (xy 87.63 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e01659e3-c4eb-44c9-a8e7-cf0d6329a850")
 	)
 	(wire
 		(pts
@@ -2609,6 +2710,16 @@
 			(type default)
 		)
 		(uuid "e1f3babb-670f-4238-9252-36b20f9efa30")
+	)
+	(wire
+		(pts
+			(xy 67.31 125.73) (xy 67.31 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3c7705f-e539-46eb-94cb-dd2a60628891")
 	)
 	(wire
 		(pts
@@ -2642,16 +2753,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 121.92) (xy 64.77 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef583038-e4a7-4243-916d-25b8cd9418ef")
-	)
-	(wire
-		(pts
 			(xy 274.32 62.23) (xy 256.54 62.23)
 		)
 		(stroke
@@ -2659,16 +2760,6 @@
 			(type default)
 		)
 		(uuid "f1afead1-4bc6-4b39-8078-ac68aaa992cd")
-	)
-	(wire
-		(pts
-			(xy 55.88 121.92) (xy 55.88 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2146f8b-391c-46b2-a766-d740500aa3da")
 	)
 	(wire
 		(pts
@@ -2682,6 +2773,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 134.62) (xy 96.52 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8a2edee-6b3b-4ee6-958e-7bb0015d314b")
+	)
+	(wire
+		(pts
 			(xy 143.51 105.41) (xy 143.51 85.09)
 		)
 		(stroke
@@ -2692,16 +2793,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 129.54) (xy 67.31 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fab38203-8983-4d6d-9259-3be7db79252e")
-	)
-	(wire
-		(pts
 			(xy 138.43 80.01) (xy 152.4 80.01)
 		)
 		(stroke
@@ -2709,16 +2800,6 @@
 			(type default)
 		)
 		(uuid "fc239b52-90d9-4927-a7c1-9a0803d1621b")
-	)
-	(wire
-		(pts
-			(xy 55.88 129.54) (xy 57.15 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fca7cd3b-5186-4aa0-98a6-0b1e55fc0c13")
 	)
 	(wire
 		(pts
@@ -2901,7 +2982,7 @@
 		(uuid "c8a373b2-5d2a-482c-ae06-36cdeb945f30")
 	)
 	(label "SBU1"
-		(at 55.88 124.46 90)
+		(at 57.15 124.46 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2961,8 +3042,8 @@
 		(uuid "f77d817a-8b0c-44e5-9aa0-48dfc9f77299")
 	)
 	(symbol
-		(lib_id "Diode:SMAJ24A")
-		(at 60.96 129.54 0)
+		(lib_id "Power_Protection:ESDA5V3L")
+		(at 62.23 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2970,9 +3051,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "06eb702d-c3b4-41bc-9bcc-435165502fd5")
+		(uuid "11852dae-98a8-4906-bd72-c833c5d45859")
 		(property "Reference" "D1"
-			(at 59.69 127 0)
+			(at 62.23 120.142 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ESDA5V3L"
+			(at 62.23 131.318 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+			(at 72.39 140.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2982,19 +3084,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ24A"
-			(at 56.896 131.826 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 60.96 134.62 0)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/esdal.pdf"
+			(at 77.47 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3004,19 +3095,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-			(at 59.69 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 24.0Vr, SMA(DO-214AC)"
-			(at 60.96 129.54 0)
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 2 Channels, SOT23"
+			(at 74.93 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3027,10 +3107,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "deca2b93-4965-467d-b537-d8a6c8c96889")
+			(uuid "10b2090e-81a5-4e45-b63b-2f5b2129c68f")
+		)
+		(pin "3"
+			(uuid "61f9b341-3736-4a2a-bc65-4eff8e82f1ef")
 		)
 		(pin "1"
-			(uuid "bf359266-09ab-4c27-8058-9fd81c764a41")
+			(uuid "a7815047-a85b-490a-bc1e-bb4db727428f")
 		)
 		(instances
 			(project "IncliSense"
@@ -3073,7 +3156,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4110"
 			(at 43.18 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3167,166 +3250,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ24A")
-		(at 82.55 127 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1968e764-5d99-4eaa-b887-643f532a8162")
-		(property "Reference" "D3"
-			(at 79.756 124.714 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMAJ24A"
-			(at 73.914 129.54 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 77.47 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-			(at 82.55 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 24.0Vr, SMA(DO-214AC)"
-			(at 82.55 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4ed9f808-b2d0-4f73-b19d-b2b7278fef2a")
-		)
-		(pin "1"
-			(uuid "6949b039-4bd9-4cbd-9202-bfb5224377bd")
-		)
-		(instances
-			(project "IncliSense"
-				(path "/5677b451-f0be-483e-ab24-21acaa3f3fb8"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMAJ24A")
-		(at 60.96 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2e0d8e8a-89c3-4454-ae73-5075efa8d3fe")
-		(property "Reference" "D2"
-			(at 60.96 119.634 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SMAJ24A"
-			(at 61.214 124.206 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 60.96 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-			(at 59.69 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 24.0Vr, SMA(DO-214AC)"
-			(at 60.96 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "17866e37-478f-4d07-a31a-432e7c780cc0")
-		)
-		(pin "2"
-			(uuid "3156ef43-a496-46f6-a071-a757295e14e1")
-		)
-		(instances
-			(project "IncliSense"
-				(path "/5677b451-f0be-483e-ab24-21acaa3f3fb8"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 128.27 59.69 0)
 		(unit 1)
@@ -3360,7 +3283,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_HandSolder"
 			(at 129.2352 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3382,7 +3305,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "TAJB226M016RNJ"
 			(at 128.27 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3442,7 +3365,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-28_Kemet-C_HandSolder"
 			(at 84.7852 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3464,7 +3387,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "TAJC107M016RNJ"
 			(at 83.82 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3491,8 +3414,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMAJ24A")
-		(at 96.52 127 270)
+		(lib_id "Power_Protection:ESDA5V3L")
+		(at 96.52 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3500,9 +3423,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "894a671a-690a-42c4-b8a9-e19576f17b8e")
-		(property "Reference" "D4"
-			(at 96.52 124.46 90)
+		(uuid "8a54f5c5-d76c-48cf-8755-2edc33d1bae7")
+		(property "Reference" "D2"
+			(at 94.996 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3512,8 +3435,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ24A"
-			(at 96.774 129.54 90)
+		(property "Value" "ESDA5V3L"
+			(at 96.774 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3523,8 +3446,20 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 91.44 127 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+			(at 81.28 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/esdal.pdf"
+			(at 96.52 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3534,19 +3469,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-			(at 96.52 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 24.0Vr, SMA(DO-214AC)"
-			(at 96.52 127 0)
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 2 Channels, SOT23"
+			(at 96.52 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3557,15 +3481,18 @@
 			)
 		)
 		(pin "2"
-			(uuid "9bf96c78-1046-4596-acac-07d0958a8eb3")
+			(uuid "71df00be-4440-4196-b99b-d9b91363f5f0")
 		)
 		(pin "1"
-			(uuid "fb5c3084-6d61-4a24-88c7-3b616e534b88")
+			(uuid "49a5e127-2c57-4fc2-a5bd-75ae230bdef4")
+		)
+		(pin "3"
+			(uuid "43acded2-08de-4b97-94bf-acf739fd8ac7")
 		)
 		(instances
 			(project "IncliSense"
 				(path "/5677b451-f0be-483e-ab24-21acaa3f3fb8"
-					(reference "D4")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -3669,7 +3596,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 86.36 127 0)
+		(at 82.55 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3679,7 +3606,7 @@
 		(dnp no)
 		(uuid "8e1b6f3a-9f26-4cf5-abb0-c2d3f51618f3")
 		(property "Reference" "R8"
-			(at 86.36 123.444 0)
+			(at 82.55 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3690,7 +3617,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 85.09 130.81 0)
+			(at 81.28 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3700,8 +3627,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 84.582 127 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 80.772 127 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3712,7 +3639,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 127 0)
+			(at 82.55 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3723,7 +3650,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 86.36 127 0)
+			(at 82.55 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3750,7 +3677,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 92.71 127 0)
+		(at 87.63 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3760,7 +3687,7 @@
 		(dnp no)
 		(uuid "93f87da2-3449-4a7a-887c-b2105b036504")
 		(property "Reference" "R9"
-			(at 92.71 123.444 0)
+			(at 87.63 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3771,7 +3698,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 91.44 130.81 0)
+			(at 86.36 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3781,8 +3708,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 90.932 127 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 85.852 127 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3793,7 +3720,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 127 0)
+			(at 87.63 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3804,7 +3731,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 92.71 127 0)
+			(at 87.63 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

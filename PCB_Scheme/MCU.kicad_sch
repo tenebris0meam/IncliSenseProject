@@ -1950,8 +1950,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:2N7000"
+		(symbol "Transistor_FET:2N7002"
 			(pin_names
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1970,7 +1971,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "2N7000"
+			(property "Value" "2N7002"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1981,7 +1982,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 				(at 5.08 -1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1994,7 +1995,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/70226/70226.pdf"
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
 				(at 5.08 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2006,7 +2007,7 @@
 					(justify left)
 				)
 			)
-			(property "Description" "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92"
+			(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2017,7 +2018,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "N-Channel MOSFET Logic-Level"
+			(property "ki_keywords" "N-Channel Switching MOSFET"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2028,7 +2029,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO?92*"
+			(property "ki_fp_filters" "SOT?23*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2039,7 +2040,7 @@
 					)
 				)
 			)
-			(symbol "2N7000_0_1"
+			(symbol "2N7002_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -2183,7 +2184,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+						(xy 2.921 0.381) (xy 3.683 0.381)
 					)
 					(stroke
 						(width 0)
@@ -2206,11 +2207,11 @@
 					)
 				)
 			)
-			(symbol "2N7000_1_1"
-				(pin passive line
-					(at 2.54 -5.08 90)
+			(symbol "2N7002_1_1"
+				(pin input line
+					(at -5.08 0 0)
 					(length 2.54)
-					(name "S"
+					(name "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2225,10 +2226,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -5.08 0 0)
+				(pin passive line
+					(at 2.54 -5.08 90)
 					(length 2.54)
-					(name "G"
+					(name "S"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4180,7 +4181,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 211.7852 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4259,7 +4260,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 180.34 116.078 90)
 			(hide yes)
 			(show_name no)
@@ -4341,7 +4342,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 78.232 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -4420,7 +4421,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 180.34 94.488 90)
 			(hide yes)
 			(show_name no)
@@ -4499,7 +4500,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 252.73 86.868 90)
 			(hide yes)
 			(show_name no)
@@ -4578,7 +4579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 92.71 43.688 90)
 			(hide yes)
 			(show_name no)
@@ -4657,7 +4658,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 247.65 79.248 90)
 			(hide yes)
 			(show_name no)
@@ -4736,7 +4737,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 99.568 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -4817,7 +4818,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 227.0252 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4898,7 +4899,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 221.9452 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4947,7 +4948,95 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:2N7000")
+		(lib_id "Transistor_FET:2N7002")
+		(at 95.25 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3a0c4c0-0ed8-47de-b5e9-dcf87c5de6da")
+		(property "Reference" "Q1"
+			(at 101.6 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 101.6 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 100.33 106.045 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 100.33 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 95.25 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9aa4955a-5a5b-495d-97cb-2260083e0251")
+		)
+		(pin "3"
+			(uuid "5a6569b1-6867-4600-97d1-18829faeb20c")
+		)
+		(pin "2"
+			(uuid "8916ed22-6270-40b9-b7e8-dd3df14cc400")
+		)
+		(instances
+			(project "IncliSense"
+				(path "/5677b451-f0be-483e-ab24-21acaa3f3fb8/86b8521c-41f2-4b07-a4a9-176176c34190"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:2N7002")
 		(at 95.25 146.05 0)
 		(unit 1)
 		(body_style 1)
@@ -4957,7 +5046,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a21c243c-fe80-4974-a0ab-e0e87791360e")
+		(uuid "ab160b35-f437-4399-b779-a12d509855d0")
 		(property "Reference" "Q2"
 			(at 101.6 144.7799 0)
 			(show_name no)
@@ -4969,7 +5058,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2N7000"
+		(property "Value" "2N7002"
 			(at 101.6 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4980,7 +5069,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 100.33 147.955 0)
 			(hide yes)
 			(show_name no)
@@ -4993,7 +5082,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/70226/70226.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
 			(at 100.33 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5005,7 +5094,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92"
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
 			(at 95.25 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5017,13 +5106,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "1595f36a-4a3f-479d-86a5-3364ab12e6a3")
+			(uuid "8da24c1c-3ab2-4634-9c99-6f619b9530f1")
 		)
 		(pin "2"
-			(uuid "3804addc-0eab-4daf-b753-2c2afd517d6f")
+			(uuid "21fde495-f481-4c9a-b2a3-421d563b76f6")
 		)
 		(pin "3"
-			(uuid "af941396-66a9-4b53-b733-efd282aa7bce")
+			(uuid "4026ca0d-4bef-4099-8a73-5bb01479c3f7")
 		)
 		(instances
 			(project "IncliSense"
@@ -5065,7 +5154,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 180.34 98.298 90)
 			(hide yes)
 			(show_name no)
@@ -5144,7 +5233,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 180.34 119.888 90)
 			(hide yes)
 			(show_name no)
@@ -5223,7 +5312,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 85.09 40.9448 0)
 			(hide yes)
 			(show_name no)
@@ -5303,7 +5392,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 57.15 118.618 90)
 			(hide yes)
 			(show_name no)
@@ -5382,7 +5471,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 252.73 89.408 90)
 			(hide yes)
 			(show_name no)
@@ -5453,7 +5542,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XRCGB16M000FXN00R0"
+		(property "Value" "XRCGB16M000FXN01R"
 			(at 91.44 36.8299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5464,7 +5553,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Crystal:Crystal_SMD_1210-4Pin_1.2x1.0mm"
 			(at 86.36 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5561,7 +5650,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC1G175"
+		(property "Value" "74LVC1G175GW"
 			(at 71.374 140.208 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5571,7 +5660,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Module:Flipper_Zero_Angled"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
 			(at 64.77 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -5663,7 +5752,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 85.09 28.2448 0)
 			(hide yes)
 			(show_name no)
@@ -5712,94 +5801,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:2N7000")
-		(at 95.25 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d2cf0c9b-d62a-41d6-ad49-17da2b4445a8")
-		(property "Reference" "Q1"
-			(at 101.6 102.8699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2N7000"
-			(at 101.6 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 100.33 106.045 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/70226/70226.pdf"
-			(at 100.33 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92"
-			(at 95.25 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "abbbfb23-e18d-48c0-b8c6-e9c4b58baff9")
-		)
-		(pin "2"
-			(uuid "cb03786f-75e4-42a7-99a8-9d847d3cc577")
-		)
-		(pin "3"
-			(uuid "5b1c3f0e-64b0-4ba3-b37f-f0cee287dd3c")
-		)
-		(instances
-			(project "IncliSense"
-				(path "/5677b451-f0be-483e-ab24-21acaa3f3fb8/86b8521c-41f2-4b07-a4a9-176176c34190"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 193.04 125.73 270)
 		(unit 1)
@@ -5811,7 +5812,7 @@
 		(dnp no)
 		(uuid "db858d93-f90d-422d-8a58-d6ca69b10eda")
 		(property "Reference" "C9"
-			(at 189.484 127.508 90)
+			(at 193.04 122.174 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5820,8 +5821,8 @@
 				)
 			)
 		)
-		(property "Value" "C"
-			(at 195.58 127.762 90)
+		(property "Value" "4.7u"
+			(at 193.548 129.794 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5830,7 +5831,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 189.23 126.6952 0)
 			(hide yes)
 			(show_name no)
@@ -6135,7 +6136,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 216.8652 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6217,7 +6218,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 96.012 134.62 90)
 			(hide yes)
 			(show_name no)
