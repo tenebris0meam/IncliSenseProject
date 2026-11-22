@@ -2315,12 +2315,6 @@
 		(uuid "38101127-9c3f-4e9f-b725-34b90bf591d1")
 	)
 	(junction
-		(at 86.36 29.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4059d3d2-40c3-4977-bbb9-e2946b77f82e")
-	)
-	(junction
 		(at 186.69 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2361,6 +2355,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "95804192-7a5f-4bad-83d6-ecb0173a504d")
+	)
+	(junction
+		(at 86.36 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9dad0747-fdfd-4926-8689-bc0404063660")
 	)
 	(junction
 		(at 189.23 100.33)
@@ -2792,7 +2792,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 29.21) (xy 88.9 29.21)
+			(xy 85.09 29.21) (xy 86.36 29.21)
 		)
 		(stroke
 			(width 0)
@@ -2869,16 +2869,6 @@
 			(type default)
 		)
 		(uuid "6d801b98-fd62-43f0-a2fb-008f7c9eb171")
-	)
-	(wire
-		(pts
-			(xy 85.09 29.21) (xy 86.36 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f8f4773-e2e0-4fa9-a803-d80679dbc7d0")
 	)
 	(wire
 		(pts
@@ -3019,6 +3009,16 @@
 			(type default)
 		)
 		(uuid "969531e5-f33d-45b0-a0bc-7bda973ae94c")
+	)
+	(wire
+		(pts
+			(xy 86.36 29.21) (xy 88.9 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98a3a676-359d-4148-9bf7-805295808f16")
 	)
 	(wire
 		(pts
@@ -3199,16 +3199,6 @@
 			(type default)
 		)
 		(uuid "b7955368-56c6-42f3-bbe9-d8773f624ad8")
-	)
-	(wire
-		(pts
-			(xy 86.36 29.21) (xy 86.36 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8ad15ca-1bfc-4189-a1ef-afccb7f031ca")
 	)
 	(wire
 		(pts
@@ -3499,6 +3489,16 @@
 			(type default)
 		)
 		(uuid "efc3ecff-2b54-427f-9b67-ebe1067b1c7c")
+	)
+	(wire
+		(pts
+			(xy 86.36 29.21) (xy 86.36 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1fcfb25-5aeb-419e-9c04-b19c9d407cdd")
 	)
 	(wire
 		(pts
@@ -4331,7 +4331,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "47k"
 			(at 82.55 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5392,7 +5392,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 57.15 118.618 90)
 			(hide yes)
 			(show_name no)
