@@ -8,7 +8,7 @@ project( IncliSense
 
 # --- Добавление библиотек ---
 # Создаём библиотеку libcmsis
-set( LIBCMSIS_DIR ${CMAKE_SOURCE_DIR}/../STM32CubeF4/Drivers/CMSIS )
+set( LIBCMSIS_DIR ${CMAKE_SOURCE_DIR}/../../STM32CubeF4/Drivers/CMSIS )
 add_library( cmsis STATIC 
     ${LIBCMSIS_DIR}/Device/ST/STM32F4xx/Source/Templates/system_stm32f4xx.c
     ${LIBCMSIS_DIR}/Device/ST/STM32F4xx/Source/Templates/gcc/startup_stm32f411xe.s
@@ -25,8 +25,9 @@ target_compile_definitions( cmsis
 )
 
 # Создаём библиотеку libll
-set( LIBLL_DIR ${CMAKE_SOURCE_DIR}/../STM32CubeF4/Drivers/STM32F4xx_HAL_Driver )
+set( LIBLL_DIR ${CMAKE_SOURCE_DIR}/../../STM32CubeF4/Drivers/STM32F4xx_HAL_Driver )
 file( GLOB_RECURSE LIBLL_SRCS "${LIBLL_DIR}/Src/*_ll_*.c" )
+list( FILTER LIBLL_SRCS EXCLUDE REGEX "(fmc|fsmc|sdmmc|usb)" )
 add_library( ll STATIC )
 target_link_libraries( ll 
     PUBLIC 
