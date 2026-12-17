@@ -6,6 +6,21 @@ project( IncliSense
     LANGUAGES C ASM
 )
 
+set( CPU_FLAGS
+    -mcpu=cortex-m4
+    -mthumb
+    -mfpu=fpv4-sp-d16
+    -mfloat-abi=hard
+)
+
+set( SECTIONS_FLAGS
+    -ffunction-sections
+    -fdata-sections
+    -Wl,--gc-sections
+)
+
+add_compile_options( ${CPU_FLAGS} )
+
 # --- Добавление библиотек ---
 # Создаём библиотеку libcmsis
 set( LIBCMSIS_DIR ${CMAKE_SOURCE_DIR}/../../STM32CubeF4/Drivers/CMSIS )
@@ -40,6 +55,26 @@ target_include_directories( ll
         ${CMAKE_SOURCE_DIR}/code/core/inc
 )
 
+# Создаём интерфейсную библиотеку freertos_config
+add_library( freertos_config INTERFACE )
+target_include_directories( freertos_config SYSTEM
+    INTERFACE
+        ${CMAKE_CURRENT_LIST_DIR}/code/core/inc
+)
+target_compile_definitions( freertos_config
+    INTERFACE
+        projCOVERAGE_TEST=0
+)
+
+# Добавляем FreeRTOS-Kernel
+set( FREERTOS_HEAP "4" CACHE STRING "" FORCE)
+set( FREERTOS_PORT "GCC_ARM_CM4F" CACHE STRING "" FORCE)
+add_subdirectory( ${CMAKE_CURRENT_LIST_DIR}/../../FreeRTOS ${CMAKE_CURRENT_BINARY_DIR}/freertos )
+target_link_libraries( freertos_kernel
+    INTERFACE
+        freertos_config
+)
+
 # --- Добавление исходников ---
 # Создаём исполняемый файл
 add_executable( ${PROJECT_NAME} )
@@ -48,6 +83,7 @@ target_link_libraries( ${PROJECT_NAME}
     PRIVATE
         cmsis 
         ll
+        freertos_kernel
 )
 
 # Добавляем исходные файлы
@@ -73,6 +109,8 @@ target_link_options( ${PROJECT_NAME}
         --specs=nosys.specs
         --specs=nano.specs
         -T ${LINKER_SCRIPT} 
+        ${CPU_FLAGS}
+        ${SECTIONS_FLAGS}
 )
 
 # --- Генерация .bin файла (опционально) ---
