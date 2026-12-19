@@ -7,6 +7,9 @@
 
 #include <stdbool.h>
 
+/** @brief Ожидаемая частота HCLK после инициализации */
+#define WANTED_HCLK_FREQ_Hz (96000000UL)
+
 /**
  * @brief Инициализировать систему тактирования
  * @details 1. устанавливает flash latency на 3 wait states,

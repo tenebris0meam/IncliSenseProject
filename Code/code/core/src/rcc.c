@@ -6,7 +6,6 @@
 #include "stm32f4xx_ll_rcc.h"
 #include "stm32f4xx_ll_system.h"
 #include "system_stm32f4xx.h"
-#include "FreeRTOSConfig.h"
 
 bool rcc_init (void) {
     // Таблица 5, стр.45 refman, при Vcc=2.7..3.6V
@@ -66,7 +65,17 @@ bool rcc_init (void) {
     // Переключаем SYS на PLL
     LL_RCC_SetSysClkSource(LL_RCC_SYS_CLKSOURCE_PLL);
 
+    // Проверяем, что SYS действительно переключился на PLL
+    max_delay = UINT32_MAX;
+    while (LL_RCC_GetSysClkSource() != LL_RCC_SYS_CLKSOURCE_STATUS_PLL) {
+        if (max_delay) {
+            max_delay--;
+        } else {
+            return false;
+        }
+    }
+
     // Обновляем переменную SystemCoreClock и проверяем её
     SystemCoreClockUpdate();
-    return (SystemCoreClock == configCPU_CLOCK_HZ);
+    return (SystemCoreClock == WANTED_HCLK_FREQ_Hz);
 }
