@@ -4,6 +4,7 @@
  */
 #include "main.h"
 #include "rcc.h"
+#include "pwr.h"
 #include <stdbool.h>
 
 /**
@@ -13,6 +14,9 @@
  *               компонент не инициализировался
  */
 static bool init (void) {
+    if (!pwr_init()) {
+        return false;
+    }
     if (!rcc_init()) {
         return false;
     }
