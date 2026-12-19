@@ -123,6 +123,11 @@ add_custom_command( TARGET ${PROJECT_NAME} POST_BUILD
 )
 
 add_custom_command( TARGET ${PROJECT_NAME} POST_BUILD
+    COMMAND ${CMAKE_SIZE} $<TARGET_FILE:${PROJECT_NAME}>
+    COMMENT "Size of a ${PROJECT_NAME}:"
+)
+
+add_custom_command( TARGET ${PROJECT_NAME} POST_BUILD
     COMMAND cp ${CMAKE_CURRENT_BINARY_DIR}/compile_commands.json ${CMAKE_SOURCE_DIR}
     COMMENT "Copying compile_commands.json"
 )
