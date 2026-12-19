@@ -93,6 +93,7 @@ target_sources( ${PROJECT_NAME}
         ${CMAKE_SOURCE_DIR}/code/core/src/main.c
         ${CMAKE_SOURCE_DIR}/code/core/src/syscalls.c
         ${CMAKE_SOURCE_DIR}/code/core/src/rcc.c
+        ${CMAKE_SOURCE_DIR}/code/core/src/pwr.c
         # src/your_file.cpp
         # src/startup.s
 )
