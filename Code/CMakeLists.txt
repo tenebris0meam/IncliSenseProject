@@ -37,6 +37,7 @@ target_compile_definitions( cmsis
     PUBLIC 
         STM32F4
         STM32F411xE
+        HSE_VALUE=16000000
 )
 
 # Создаём библиотеку libll
@@ -91,6 +92,7 @@ target_sources( ${PROJECT_NAME}
     PRIVATE
         ${CMAKE_SOURCE_DIR}/code/core/src/main.c
         ${CMAKE_SOURCE_DIR}/code/core/src/syscalls.c
+        ${CMAKE_SOURCE_DIR}/code/core/src/rcc.c
         # src/your_file.cpp
         # src/startup.s
 )
