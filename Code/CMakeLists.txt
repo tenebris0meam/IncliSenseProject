@@ -38,6 +38,7 @@ target_compile_definitions( cmsis
         STM32F4
         STM32F411xE
         HSE_VALUE=16000000
+        USE_FULL_LL_DRIVER
 )
 
 # Создаём библиотеку libll
@@ -88,12 +89,10 @@ target_link_libraries( ${PROJECT_NAME}
 )
 
 # Добавляем исходные файлы
+file( GLOB_RECURSE MY_SOURCES CONFIGURE_DEPENDS "${CMAKE_SOURCE_DIR}/code/core/src/*.c" )
 target_sources( ${PROJECT_NAME}
     PRIVATE
-        ${CMAKE_SOURCE_DIR}/code/core/src/main.c
-        ${CMAKE_SOURCE_DIR}/code/core/src/syscalls.c
-        ${CMAKE_SOURCE_DIR}/code/core/src/rcc.c
-        ${CMAKE_SOURCE_DIR}/code/core/src/pwr.c
+        ${MY_SOURCES}
         # src/your_file.cpp
         # src/startup.s
 )
